@@ -17,16 +17,14 @@
 
 <h3 align="center">🚀 AI Engineer (Aspirant) · BSc @ IIT Madras · Python Developer · ML Enthusiast</h3>
 
----
-
-### 👋 Basic Information
-
-**Name:** Khyati Chaturvedi
-
-**Education:**
-- BS in Data Science and Applications
-- IIT Madras (Online Degree)
-- 2023 – 2027
+<!-- Top Icons -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/AI%2FML-6200EA?style=for-the-badge&logo=python&logoColor=white" alt="AI/ML"/>
+  <img src="https://img.shields.io/badge/Backend-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Backend"/>
+  <img src="https://img.shields.io/badge/Data%20Science-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Data Science"/>
+  <img src="https://img.shields.io/badge/RAG-FF6B35?style=for-the-badge&logo=openai&logoColor=white" alt="RAG"/>
+</div>
 
 ---
 
@@ -88,10 +86,10 @@
 
 ## 📌 Featured Projects
 
+- 🔒 **SmartSac** - Advanced security solutions and smart access control
+- 🛡️ **Suraksha** - Comprehensive security framework and threat management
 - 🤖 **LLM Data Analyzer** - AI-powered document analysis with semantic search
-- 🎓 **Placement Portal Application** - Full-stack application for placement management
 - 💰 **Expense Tracker** - Personal finance management tool
-- 🏥 **Hospital Management System** - Complete hospital management solution
 
 ---
 
@@ -120,7 +118,7 @@
 ## 📊 My GitHub Stats (Live)
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chaturvedikhyati&show_icons=true&theme=vision-friendly-dark&count_private=true&include_all_commits=true" alt="Khyati's GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=chaturvedikhyati&show_icons=true&theme=vision-friendly-dark&count_private=true&include_all_commits=true" alt="Khyati's GitHub Stats"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chaturvedikhyati&theme=vision_friendly_dark"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chaturvedikhyati&theme=vision_friendly_dark"/>
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chaturvedikhyati&theme=vision_friendly_dark"/>
