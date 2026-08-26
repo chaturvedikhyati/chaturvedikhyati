@@ -138,7 +138,7 @@
 
 - **GitHub:** [github.com/chaturvedikhyati](https://github.com/chaturvedikhyati)
 - **LinkedIn:** [linkedin.com/in/khyati-chaturvedi](https://www.linkedin.com/in/khyati-chaturvedi/)
-- **Email:** khyatione2001@gmail.com (Update with your professional email)
+- **Email:** khyatione2001@gmail.com
 
 ---
 
