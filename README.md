@@ -15,7 +15,7 @@
 
 <h1 align="center">Hi there, I'm Khyati Chaturvedi 👋</h1>
 
-<h3 align="center">🚀 AI Engineer (Aspirant) · BSc @ IIT Madras · Python Developer · ML Enthusiast</h3>
+<h3 align="center">🚀 AI Engineer (Aspirant) · BS @ IIT Madras · Python Developer · ML Enthusiast</h3>
 
 <!-- Top Icons -->
 <div align="center">
