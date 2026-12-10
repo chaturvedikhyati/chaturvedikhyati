@@ -13,7 +13,7 @@
 <!-- Profile Views & Socials -->
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=chaturvedikhyati&label=Profile%20Views&color=7c3aed&style=for-the-badge" alt="Profile Views"/>
-  <a href="https://www.linkedin.com/in/khyati-chaturvedi/">
+  <a href="https://www.linkedin.com/in/khyati-chaturvedi-231b733a2/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:khyatione2001@gmail.com">
