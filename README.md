@@ -1,6 +1,6 @@
 <!-- Top Aesthetic Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,45:1e1b4b,100:7c3aed&height=200&section=header&text=Khyati%20Chaturvedi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Developer%20%7C%20SDE%20%26%20ML%20Engineer%20%7C%20IIT%20Madras&descAlignY=62&descSize=17" width="100%" alt="Khyati Chaturvedi Banner"/>
+  <img src="./banner.svg" width="100%" alt="Khyati Chaturvedi Banner"/>
 </p>
 
 <!-- Animated Typing Header -->
@@ -49,12 +49,16 @@
 ### ⚡ 📊 GitHub Stats
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=chaturvedikhyati&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="Khyati's GitHub Stats"/>
-  <img height="175" src="https://streak-stats.demolab.com/?user=chaturvedikhyati&theme=tokyonight&hide_border=true&background=0D1117" alt="Khyati's GitHub Streak"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chaturvedikhyati&theme=tokyonight" alt="Khyati's Profile Details"/>
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaturvedikhyati&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages"/>
+  <img height="170" src="https://streak-stats.demolab.com/?user=chaturvedikhyati&theme=tokyonight&hide_border=true&background=0D1117" alt="Khyati's GitHub Streak"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chaturvedikhyati&theme=tokyonight" alt="Repos Per Language"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chaturvedikhyati&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Activity Graph"/>
 </p>
 
 ---
