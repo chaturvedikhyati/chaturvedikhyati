@@ -57,10 +57,6 @@
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chaturvedikhyati&theme=tokyonight" alt="Repos Per Language"/>
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=chaturvedikhyati&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Activity Graph"/>
-</p>
-
 ---
 
 ### 💻 Tech Stack
